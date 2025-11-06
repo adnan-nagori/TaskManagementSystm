@@ -1,0 +1,11 @@
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* .toolbar select,
+.toolbar input {
+  width: 180px;
+} */

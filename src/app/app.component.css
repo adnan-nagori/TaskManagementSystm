@@ -1,4 +1,25 @@
 .topnav {
     background:  var(--primary);
     padding: 12px 20px;
+    display: flex;
+    gap: 20;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.topnav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+.topnav a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+.topnav a.active {
+    background: #ffffff;
+    color: var(--primary);
 }

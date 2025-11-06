@@ -10,8 +10,8 @@
           <p class="muted">{{ p.description || '—' }}</p>
         </div>
         <div class="actions">
-          <button (click)="edit(p.id)">Edit</button>
-          <button (click)="delete(p.id)">Delete</button>
+          <button class="btn btn-primary" (click)="edit(p.id)">Edit</button>
+          <button class="btn btn-danger" (click)="delete(p.id)">Delete</button>
         </div>
       </div>
     </li>

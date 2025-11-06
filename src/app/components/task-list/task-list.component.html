@@ -33,7 +33,7 @@
       <option value="desc">Desc</option>
     </select>
 
-    <button class="btn" (click)="create()">+ New Task</button>
+    <button class="btn btn-primary" (click)="create()">+ New Task</button>
   </div>
 
   <ul class="list">
@@ -49,8 +49,8 @@
         <p class="muted">{{ t.description }}</p>
       </div>
       <div class="actions">
-        <a [routerLink]="['/tasks/edit', t.id]">Edit</a>
-        <button (click)="delete(t.id)">Delete</button>
+        <a class="btn btn-primary" [routerLink]="['/tasks/edit', t.id]">Edit</a>
+        <button class="btn btn-danger" (click)="delete(t.id)">Delete</button>
       </div>
     </li>
   </ul>
