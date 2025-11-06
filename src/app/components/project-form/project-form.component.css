@@ -1,0 +1,5 @@
+.page { padding: 16px; max-width: 640px; }
+label { display:block; margin-top:12px; }
+input, textarea, select { width: 100%; padding: 8px; margin-top: 4px; }
+.buttons { display:flex; gap: 8px; margin-top: 16px; }
+.error { color: #b00020; font-size: 12px; }

@@ -1,0 +1,19 @@
+<div class="page">
+  <h2>Projects</h2>
+  <button class="btn" (click)="create()">+ New Project</button>
+
+  <ul class="cards">
+    <li *ngFor="let p of projects; trackBy: trackById" class="card">
+      <div class="row">
+        <div>
+          <h3>{{ p.name }}</h3>
+          <p class="muted">{{ p.description || '—' }}</p>
+        </div>
+        <div class="actions">
+          <button (click)="edit(p.id)">Edit</button>
+          <button (click)="delete(p.id)">Delete</button>
+        </div>
+      </div>
+    </li>
+  </ul>
+</div>

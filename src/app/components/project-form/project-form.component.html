@@ -1,0 +1,18 @@
+<div class="page">
+  <h2>{{ editMode ? 'Edit Project' : 'Create Project' }}</h2>
+  <form [formGroup]="form" (ngSubmit)="save()">
+    <label>Name</label>
+    <input formControlName="name"/>
+    <div *ngIf="form.controls['name'].touched && form.controls['name'].invalid" class="error">
+      Name is required (max 100).
+    </div>
+
+    <label>Description</label>
+    <textarea formControlName="description" rows="4"></textarea>
+
+    <div class="buttons">
+      <button type="submit" [disabled]="form.invalid">{{ editMode ? 'Update' : 'Create' }}</button>
+      <button type="button" (click)="cancel()">Cancel</button>
+    </div>
+  </form>
+</div>

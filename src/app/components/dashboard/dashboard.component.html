@@ -1,0 +1,16 @@
+<div class="page">
+  <h2>Dashboard</h2>
+  <ul class="cards">
+    <li *ngFor="let c of cards; trackBy: trackById" class="card">
+      <h3>{{ c.project.name }}</h3>
+      <p class="muted">{{ c.project.description || '—' }}</p>
+      <div class="counts">
+        <span>Total: {{ c.total }}</span>
+        <span>Not Started: {{ c.notStarted }}</span>
+        <span>In Progress: {{ c.inProgress }}</span>
+        <span>Completed: {{ c.completed }}</span>
+      </div>
+      <a [routerLink]="['/projects/edit', c.project.id]">Open Project</a>
+    </li>
+  </ul>
+</div>
