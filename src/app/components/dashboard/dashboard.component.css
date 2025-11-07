@@ -3,3 +3,12 @@
 .card { border:1px solid #ddd; border-radius:6px; padding:12px; }
 .counts { display:flex; flex-direction:column; gap:4px; margin:8px 0; }
 .muted { color:#666; }
+
+.card a {
+    text-decoration: none;
+    background-color: #0000ffab;
+    color: #fff;
+    padding: 5px;
+    border-radius: 5px;
+    text-align: left !important;
+}
