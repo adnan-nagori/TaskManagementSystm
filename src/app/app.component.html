@@ -1,8 +1,14 @@
+
+
 <nav class="topnav">
   <a routerLink="/dashboard" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Dashboard</a>
   <a routerLink="/projects" routerLinkActive="active">Projects</a>
   <a routerLink="/tasks" routerLinkActive="active">Tasks</a>
+
+  <span style="flex:1"></span>
+
+  <button class="btn btn-secondary" *ngIf="!auth.isLoggedIn()" routerLink="/login">Login</button>
+  <button class="btn btn-danger" *ngIf="auth.isLoggedIn()" (click)="logout()">Logout</button>
 </nav>
-<main class="container">
-  <router-outlet></router-outlet>
-</main>
+
+<router-outlet></router-outlet>

@@ -1,0 +1,13 @@
+<div class="page" style="max-width:400px;margin:auto;">
+  <h2>Login</h2>
+
+  <label>Username</label>
+  <input [(ngModel)]="username" />
+
+  <label>Password</label>
+  <input type="password" [(ngModel)]="password" />
+
+  <button class="btn" (click)="login()">Login</button>
+
+  <p *ngIf="error" style="color:red;margin-top:10px;">{{ error }}</p>
+</div>
