@@ -3,7 +3,7 @@ import { Project } from '../../models/project.model';
 import { ProjectService } from '../../services/project.service';
 import { CommonModule, NgFor, NgIf } from '@angular/common';
 import { TaskService } from '../../services/task.service';
-import { RouterLink } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
 
 
 interface Task {
@@ -23,7 +23,11 @@ export class DashboardComponent {
 
   cards: Array<{ project: Project; total: number; notStarted: number; inProgress: number; completed: number; }> = [];
 
-  constructor(private projects: ProjectService, private tasks: TaskService) {
+  constructor(
+    private projects: ProjectService, 
+    private tasks: TaskService,
+    private router: Router
+  ) {
     this.refresh();
   }
 
@@ -43,5 +47,7 @@ export class DashboardComponent {
   }
 
   trackById(i: number, x: any) { return x.project.id; }
+
+  create() { this.router.navigate(['/projects/create']); }
 
 }

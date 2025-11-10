@@ -1,5 +1,7 @@
 <div class="page">
   <h2>Dashboard</h2>
+  <button class="btn" (click)="create()"> Add New Project</button>
+
   <ul class="cards">
     <li *ngFor="let c of cards; trackBy: trackById" class="card">
       <h3>{{ c.project.name }}</h3>
